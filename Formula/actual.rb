@@ -1,28 +1,28 @@
 class Actual < Formula
   desc "ADR-powered AI context file generator"
   homepage "https://cli.actual.ai"
-  version "0.20.0"
+  version "0.20.1"
   license "UNLICENSED"
 
   on_macos do
     on_arm do
       url "https://github.com/actual-software/actual-releases/releases/download/v#{version}/actual-darwin-arm64.tar.gz"
-      sha256 "4efdf2a37696f24aaade12cab06ecbd134302b4c452e6e9a4e5f2d9f5175306b"
+      sha256 "4d586b180a6cd3233db5fc2caa684d5f91ce8cc271e1b5d7a1b9fbb089e6b1c1"
     end
     on_intel do
       url "https://github.com/actual-software/actual-releases/releases/download/v#{version}/actual-darwin-x64.tar.gz"
-      sha256 "45d5b494a08b5629c3db4b73ed7a859f734244ccc273892caa2d8cdc8aa82f92"
+      sha256 "d8b71b9bddf3ad229363f866d0afa7a731dcf04182bc8fa1984c8a9d61f7e699"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/actual-software/actual-releases/releases/download/v#{version}/actual-linux-arm64.tar.gz"
-      sha256 "813fb0cde35c3a50267e460af07bb75f00b499ecd8bd53a2e895d59fbb1cf30f"
+      sha256 "0a6a872d03621fa886091fb9b39be8e7f4556e813caf1b3c216917da0df2e2e0"
     end
     on_intel do
       url "https://github.com/actual-software/actual-releases/releases/download/v#{version}/actual-linux-x64.tar.gz"
-      sha256 "4958fe9743eb755e83e10dcc760f530fad136d9791c3549ecad3463220b09a2b"
+      sha256 "85865ef7c17e36d14ded10379739171b3c3982c5066f9091263dd19a5ce20120"
     end
   end
 
