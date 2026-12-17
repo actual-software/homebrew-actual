@@ -34,7 +34,11 @@ class Actual < Formula
     assert_match version.to_s, shell_output("#{bin}/actual --version")
   end
 
+  # Gatekeeper and the quarantine attribute are macOS's, so Linux gets no
+  # caveat.
   def caveats
+    return unless OS.mac?
+
     <<~EOS
       Apple-approved code signing is on the way — our Apple Developer
       application is currently under review.
